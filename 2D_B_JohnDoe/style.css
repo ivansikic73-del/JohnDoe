@@ -1,3 +1,4 @@
+
 * {
     margin: 0;
     padding: 0;
@@ -13,14 +14,10 @@ main {
     margin: 60px 100px;
 }
 
-.flex {
+header {
     display: flex;
     justify-content: space-between;
-}
-
-header {
     align-items: center;
-    padding-bottom: 30px;
 }
 
 nav {
@@ -35,11 +32,7 @@ a {
 
 section {
     margin-top: 80px;
-    padding: 20px 0;
-}
-
-.hero {
-    align-items: center;
+    padding: 20px;
 }
 
 h1 {
@@ -55,15 +48,20 @@ p {
     margin: 15px 0;
 }
 
-.box {
+section div {
+    display: inline-block;
     background-color: #333;
     width: 40%;
     padding: 20px;
     margin: 10px;
 }
 
-.box h2 {
-    margin: 15px 0;
+button {
+    background-color: orange;
+    color: white;
+    border: none;
+    padding: 12px 20px;
+    margin-top: 10px;
 }
 
 input, textarea {
@@ -73,12 +71,4 @@ input, textarea {
     border: 1px solid gray;
     padding: 10px;
     margin: 10px 0;
-}
-
-button {
-    background-color: orange;
-    color: white;
-    border: none;
-    padding: 12px 20px;
-    margin-top: 10px;
 }
