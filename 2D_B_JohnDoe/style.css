@@ -1,13 +1,13 @@
-
 * {
     margin: 0;
     padding: 0;
+    box-sizing: border-box;
 }
 
 body {
-    background-color: #222;
-    color: white;
-    font-family: Arial;
+    background-color: rgb(34, 34, 34);
+    color: rgb(255, 255, 255);
+    font-family: Arial, sans-serif;
 }
 
 main {
@@ -22,11 +22,11 @@ header {
 
 nav {
     display: flex;
-    column-gap: 30px;
+    gap: 30px;
 }
 
 a {
-    color: white;
+    color: rgb(255, 255, 255);
     text-decoration: none;
 }
 
@@ -41,7 +41,7 @@ h1 {
 }
 
 h4 {
-    color: orange;
+    color: rgb(255, 165, 0);
 }
 
 p {
@@ -50,25 +50,26 @@ p {
 
 section div {
     display: inline-block;
-    background-color: #333;
+    background-color: rgb(51, 51, 51);
     width: 40%;
     padding: 20px;
     margin: 10px;
 }
 
 button {
-    background-color: orange;
-    color: white;
+    background-color: rgb(255, 165, 0);
+    color: rgb(255, 255, 255);
     border: none;
     padding: 12px 20px;
     margin-top: 10px;
 }
 
-input, textarea {
+input,
+textarea {
     display: block;
-    background-color: #333;
-    color: white;
-    border: 1px solid gray;
+    background-color: rgb(51, 51, 51);
+    color: rgb(255, 255, 255);
+    border: 1px solid rgb(128, 128, 128);
     padding: 10px;
     margin: 10px 0;
 }
