@@ -1,71 +1,139 @@
 * {
     margin: 0;
     padding: 0;
+    box-sizing: border-box;
 }
 
 body {
-    background-color: rgb(34, 34, 34);
+    background-color: rgb(43, 44, 44);
     color: rgb(255, 255, 255);
-    font-family: Arial, sans-serif;
+    font-family: "Poppins", sans-serif;
 }
 
 main {
-    margin: 60px 100px;
+    width: 90%;
+    max-width: 1100px;
+    margin: 20px auto;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
 }
 
 nav {
+    height: 90px;
     display: flex;
-    gap: 30px;
+    align-items: center;
+    justify-content: space-between;
 }
 
-a {
+nav a {
     color: rgb(255, 255, 255);
+    text-decoration: none;
+    margin-left: 25px;
 }
 
 section {
     margin-top: 80px;
-    padding: 20px;
+    padding: 20px 0;
 }
 
 h1 {
-    font-size: 35px;
-    margin-bottom: 20px;
+    font-size: 36px;
+    margin-bottom: 15px;
 }
 
-h4 {
+span {
     color: rgb(255, 175, 0);
 }
 
 p {
     margin: 15px 0;
-}
-
-section div {
-    display: inline-block;
-    border-radius: 4%;
-    width: 40%;
-    padding: 20px;
-    margin: 10px;
+    line-height: 1.5;
 }
 
 button {
     background-color: rgb(255, 175, 0);
     color: rgb(255, 255, 255);
-    border: none;
-    padding: 12px 20px;
-    margin-top: 10px;
+    border: 2px solid rgb(255, 175, 0);
+    padding: 12px 24px;
+    margin: 10px 10px 0 0;
+    border-radius: 3px;
+    cursor: pointer;
 }
 
-button:hover {
-    background-color: rgb(255, 135, 0);
-    transition-duration: 0.2s;
+button.outline {
+    background-color: transparent;
+    color: rgb(255, 175, 0);
+}
+
+.center {
+    text-align: center;
+    margin-bottom: 35px;
+}
+
+#hero, #about, .row {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 30px;
+    flex: 1 1 45%;
+    min-width: 260px;
+}
+
+.services-box {
+    width: 570px;
+    height: 215px;
+}
+
+#hero div, #about div, .row div{
+    flex: 1 1 45%;
+    min-width: 260px;
+}
+
+.about-left {
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    min-height: 250px;
+}
+
+.bg-shape {
+    position: absolute;
+    width: 280px;
+    z-index: -1;
+}
+
+#services .row div {
+    border-radius: 7px;
+    padding: 30px;
+}
+
+#services h2 {
+    margin: 12px 0;
+}
+
+#contact .row {
+    align-items: flex-start;
+    text-decoration: underline;
 }
 
 input, textarea {
-    display: block;
-    background-color: rgb(51, 51, 51);
-    border: gray 1px;
+    width: 100%;
+    background-color: rgb(60, 61, 61);
+    border: 1px solid gray;
     color: rgb(255, 255, 255);
-    padding: 10px;
-    margin: 10px;
+    padding: 12px;
+    margin-bottom: 15px;
+    text-decoration: underline;
+    text-decoration-color: gray;
+}
+
+footer {
+    margin-top: 60px;
+    text-align: center;
 }
