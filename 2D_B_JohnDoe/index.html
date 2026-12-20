@@ -1,4 +1,4 @@
-+<!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
@@ -11,90 +11,111 @@
     <main>
 
         <header>
-            <img src="img/j.png" width="40" alt="Logo">
-
             <nav>
-                <a href="#about">About me</a>
-                <a href="#services">Services</a>
-                <a href="#portfolio">Portfolio</a>
-                <a href="#contact">Contact</a>
+                <img src="img/j.png" width="44" alt="Logo">
+                <div>
+                    <a href="#about">About me</a>
+                    <a href="#services">Services</a>
+                    <a href="#portfolio">Portfolio</a>
+                    <a href="#contact">Contact</a>
+                </div>
             </nav>
         </header>
 
-        <section>
-            <h4>HELLO</h4>
-            <h1>I'm John Doe</h1>
-            <p>This is my very own first page that I made during CII course.</p>
-            <button>Contact me</button>
-            <img src="img/hero-img-1.png" width="300" alt="John Doe">
+        <section id="hero">
+            <div>
+                <h4>— HELLO</h4>
+                <h1>I'm <span>John Doe</span></h1>
+                <p>This is my very own first page that I made during CII course.</p>
+                <button class="outline">Contact me</button>
+            </div>
+            <img src="img/hero-img-1.png" width="550" alt="John Doe">
         </section>
 
         <section id="about">
+            <div class="about-left">
+                <img class="bg-shape" src="img/about-shap-bg-1.png" alt="">
+                <div>
+                    <h1>About Me</h1>
+                    <img src="img/rectangle-6.png" width="80" height="4" alt="Divider">
+                </div>
+            </div>
 
-            <h1>About me</h1>
-            <img src="img/rectangle-6.png" width="100" height="5" alt="About me">
-            <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p>
-            <button>View works</button>
-            <button style="background-color: rgb(51, 51, 51); color: rgb(254, 187, 36); border: 2px rgb(254, 187, 36);">Download CV</button>
+            <div>
+                <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.</p>
+                <br>
+                <p>Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nu pariatur excepteur sint occaecat.</p>
+                <button>View works</button>
+                <button class="outline">Download CV</button>
+            </div>
         </section>
 
         <section id="services">
-            <h1>Services</h1>
-            <img src="img/rectangle-6.png" width="100" height="5" alt="About me">
-            <p>Here are some of the services I offer.</p>
-
-            <div style="background-color: rgb(36, 176, 254);">
-                <h2>UX Research</h2>
-                <img src="img/phone-icon-1.png" width="30" alt="UX Research">
-                <p>Duis aute irure dolor in reprehenderit in voluptate velit esse.</p>
+            <div class="center">
+                <h1>Services</h1>
+                <img src="img/rectangle-6.png" width="80" height="4" alt="Divider">
+                <p>Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum. Sed ut perspiciatis unde omnis iste natur</p>
             </div>
 
-            <div style="background-color: rgb(254, 187, 36);">
-                <h2>App Design</h2>
-                <img src="img/phone-icon-1-2.png" width="30" alt="App Design">
-                <p>Duis aute irure dolor in reprehenderit in voluptate velit esse.</p>
-            </div>
+            <div class="row">
+                <div class="services-box" style="background-color: rgb(36, 176, 254);">
+                    <img src="img/phone-icon-1.png" width="30" alt="UX Research">
+                    <h2>UX Research</h2>
+                    <p>Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat</p>
+                </div>
 
-            <div style="background-color: rgb(214, 54, 208);">
-                <h2>Web Development</h2>
-                <img src="img/image.png" width="30" alt="Web Development">
-                <p>Duis aute irure dolor in reprehenderit in voluptate velit esse.</p>
-            </div>
+                <div class="services-box" style="background-color: rgb(254, 187, 36);">
+                    <img src="img/image.png" width="30" alt="Web Development">
+                    <h2>Web Development</h2>
+                    <p>Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat</p>
+                </div>
 
-            <div style="background-color: rgb(2, 204, 71);">
-                <h2>Web Design</h2>
-                <img src="img/code-icon-1.png" width="30" alt="Web Design">
-                <p>Duis aute irure dolor in reprehenderit in voluptate velit esse.</p>
+                <div class="services-box" style="background-color: rgb(214, 54, 208);">
+                    <img src="img/phone-icon-1-2.png" width="30" alt="App Design">
+                    <h2>App Design</h2>
+                    <p>Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat</p>
+                </div>
+
+                <div class="services-box" style="background-color: rgb(2, 204, 71);">
+                    <img src="img/code-icon-1.png" width="30" alt="Web Design">
+                    <h2>Web Design</h2>
+                    <p>Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat</p>
+                </div>
             </div>
         </section>
 
         <section id="contact">
-            <h1>Contact me</h1>
-            <img src="img/rectangle-6.png" width="100" height="5" alt="About me">
+            <div class="center">
+                <h1>Contact me</h1>
+                <img src="img/rectangle-6.png" width="80" height="4" alt="Divider">
+            </div>
 
-            <h3>Contact info</h3>
-            <p>+385 91 123 456</p>
-            <p>www.mojadomena.com</p>
-            <p>marin.ivandic@aspira.com</p>
+            <div class="row">
+                <div>
+                    <h3>Contact info</h3>
+                    <p>Aspira</p>
+                    <p>marin.ivandic@aspira.com</p>
+                    <p>+385 91 123 456</p>
+                    <p>https://mojadomena.com</p>
+                    <h3>Follow me</h3>
+                </div>
 
-            <h3>Follow me</h3>
-            <p>Aspira</p>
+                <div>
+                    <p>NAME</p>
+                    <input type="text" placeholder="Type your name">
 
-            <h2>Send me a message</h2>
+                    <p>PHONE NUMBER</p>
+                    <input type="text" placeholder="Type your phone number">
 
-            <p>NAME</p>
-            <input type="text" placeholder="Type your name">
+                    <p>EMAIL</p>
+                    <input type="email" placeholder="Type your email">
 
-            <p>PHONE NUMBER</p>
-            <input type="text" placeholder="Type your phone number">
+                    <p>MESSAGE</p>
+                    <textarea rows="5" placeholder="Type your message"></textarea>
 
-            <p>EMAIL</p>
-            <input type="email" placeholder="Type your email">
-
-            <p>MESSAGE</p>
-            <textarea placeholder="Type your message"></textarea>
-
-            <button type="button">Send message</button>
+                    <button type="button">Send message</button>
+                </div>
+            </div>
         </section>
 
         <footer>
